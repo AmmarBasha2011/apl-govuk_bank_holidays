@@ -1,0 +1,20 @@
+{
+  "name": "govuk_bank_holidays",
+  "package": "govuk-bank-holidays",
+  "version": "1.0.0",
+  "title": "مكتبة govuk_bank_holidays — مكتبة govuk_bank_holidays للغة APL للغة APL",
+  "description": "مكتبة govuk_bank_holidays للغة APL. كلمات عربية للغة APL تلف حزمة govuk_bank_holidays.",
+  "entry": "govuk_bank_holidays_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "govuk-bank-holidays"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "govuk_bank_holidays"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-govuk_bank_holidays"
+}
